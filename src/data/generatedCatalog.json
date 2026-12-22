@@ -1,13 +1,14 @@
 {
-  "generatedAt": "2026-12-21T17:58:53.634Z",
+  "generatedAt": "2026-12-22T15:57:36.157Z",
   "sources": {
     "pokemon": {
-      "status": "ok",
-      "syncedAt": "2026-12-21T17:58:53.634Z"
+      "status": "preserved_previous_snapshot",
+      "syncedAt": "2026-12-22T15:57:36.157Z",
+      "error": "Error: 502 https://api.pokemontcg.io/v2/sets?pageSize=250"
     },
     "mtg": {
       "status": "ok",
-      "syncedAt": "2026-12-21T17:58:53.634Z"
+      "syncedAt": "2026-12-22T15:57:36.157Z"
     }
   },
   "games": {
@@ -141,16 +142,6 @@
             "sourceId": "9d739461-c5ac-43a1-af41-3d5a585b5c8d"
           },
           {
-            "code": "SOC",
-            "name": "Secrets of Strixhaven Commander",
-            "kinds": [
-              "sealed",
-              "singles"
-            ],
-            "releaseDate": "2026-04-24",
-            "sourceId": "97fab8d1-480a-419d-ab14-663968e29b9c"
-          },
-          {
             "code": "SOS",
             "name": "Secrets of Strixhaven",
             "kinds": [
@@ -159,6 +150,16 @@
             ],
             "releaseDate": "2026-04-24",
             "sourceId": "e487c9ce-5e76-4756-bcd0-e4b7db5c38a3"
+          },
+          {
+            "code": "SOC",
+            "name": "Secrets of Strixhaven Commander",
+            "kinds": [
+              "sealed",
+              "singles"
+            ],
+            "releaseDate": "2026-04-24",
+            "sourceId": "97fab8d1-480a-419d-ab14-663968e29b9c"
           },
           {
             "code": "TMT",
@@ -216,16 +217,6 @@
             "sourceId": "a1c7b891-9e96-434c-9994-be58b62b27f1"
           },
           {
-            "code": "EOE",
-            "name": "Edge of Eternities",
-            "kinds": [
-              "sealed",
-              "singles"
-            ],
-            "releaseDate": "2025-08-01",
-            "sourceId": "452951cf-378b-4472-b7fe-572fe2af2ac0"
-          },
-          {
             "code": "EOC",
             "name": "Edge of Eternities Commander",
             "kinds": [
@@ -234,6 +225,16 @@
             ],
             "releaseDate": "2025-08-01",
             "sourceId": "b6ec8c6b-b4e6-4cb4-84d6-06234ace3b44"
+          },
+          {
+            "code": "EOE",
+            "name": "Edge of Eternities",
+            "kinds": [
+              "sealed",
+              "singles"
+            ],
+            "releaseDate": "2025-08-01",
+            "sourceId": "452951cf-378b-4472-b7fe-572fe2af2ac0"
           },
           {
             "code": "FIC",
@@ -321,16 +322,6 @@
             "sourceId": "9201567c-bab5-4720-aac9-260e6741f115"
           },
           {
-            "code": "FDN",
-            "name": "Foundations",
-            "kinds": [
-              "sealed",
-              "singles"
-            ],
-            "releaseDate": "2024-11-15",
-            "sourceId": "a7ecb771-d1b6-4dec-8cf5-8d45179f21e0"
-          },
-          {
             "code": "FDC",
             "name": "Foundations Commander",
             "kinds": [
@@ -341,14 +332,14 @@
             "sourceId": "2a0b24ac-7614-4a08-b58a-b64f7c173361"
           },
           {
-            "code": "DSK",
-            "name": "Duskmourn: House of Horror",
+            "code": "FDN",
+            "name": "Foundations",
             "kinds": [
               "sealed",
               "singles"
             ],
-            "releaseDate": "2024-09-27",
-            "sourceId": "a111d8a9-b647-48ec-afab-2b78f92173f5"
+            "releaseDate": "2024-11-15",
+            "sourceId": "a7ecb771-d1b6-4dec-8cf5-8d45179f21e0"
           },
           {
             "code": "DSC",
@@ -361,14 +352,24 @@
             "sourceId": "4c822528-83c3-42c7-8708-dd1d37166819"
           },
           {
-            "code": "BLC",
-            "name": "Bloomburrow Commander",
+            "code": "DSK",
+            "name": "Duskmourn: House of Horror",
+            "kinds": [
+              "sealed",
+              "singles"
+            ],
+            "releaseDate": "2024-09-27",
+            "sourceId": "a111d8a9-b647-48ec-afab-2b78f92173f5"
+          },
+          {
+            "code": "BLB",
+            "name": "Bloomburrow",
             "kinds": [
               "sealed",
               "singles"
             ],
             "releaseDate": "2024-08-02",
-            "sourceId": "c0f860b9-a2d0-4fd7-bfac-a49ac60c84f1"
+            "sourceId": "a2f58272-bba6-439d-871e-7a46686ac018"
           },
           {
             "code": "MB2",
@@ -381,14 +382,14 @@
             "sourceId": "1e6879fe-2f29-4ad7-8d42-7f5bfb469f4a"
           },
           {
-            "code": "BLB",
-            "name": "Bloomburrow",
+            "code": "BLC",
+            "name": "Bloomburrow Commander",
             "kinds": [
               "sealed",
               "singles"
             ],
             "releaseDate": "2024-08-02",
-            "sourceId": "a2f58272-bba6-439d-871e-7a46686ac018"
+            "sourceId": "c0f860b9-a2d0-4fd7-bfac-a49ac60c84f1"
           },
           {
             "code": "ACR",
@@ -411,16 +412,6 @@
             "sourceId": "f5e00721-cf99-43ba-bf16-b22d56d12c73"
           },
           {
-            "code": "H2R",
-            "name": "Modern Horizons 2 Timeshifts",
-            "kinds": [
-              "sealed",
-              "singles"
-            ],
-            "releaseDate": "2024-06-14",
-            "sourceId": "20e53d4f-2ce8-4d82-9c7c-e6378a0134ad"
-          },
-          {
             "code": "MH3",
             "name": "Modern Horizons 3",
             "kinds": [
@@ -429,6 +420,16 @@
             ],
             "releaseDate": "2024-06-14",
             "sourceId": "3ed80bb6-77e8-4aa7-8262-95377a38aba1"
+          },
+          {
+            "code": "H2R",
+            "name": "Modern Horizons 2 Timeshifts",
+            "kinds": [
+              "sealed",
+              "singles"
+            ],
+            "releaseDate": "2024-06-14",
+            "sourceId": "20e53d4f-2ce8-4d82-9c7c-e6378a0134ad"
           },
           {
             "code": "OTC",
@@ -516,16 +517,6 @@
         "label": "2023",
         "sets": [
           {
-            "code": "LCC",
-            "name": "The Lost Caverns of Ixalan Commander",
-            "kinds": [
-              "sealed",
-              "singles"
-            ],
-            "releaseDate": "2023-11-17",
-            "sourceId": "d253edc3-5bc7-4cf1-9446-a8540dedffa5"
-          },
-          {
             "code": "LCI",
             "name": "The Lost Caverns of Ixalan",
             "kinds": [
@@ -534,6 +525,16 @@
             ],
             "releaseDate": "2023-11-17",
             "sourceId": "70169a6e-89d1-4a3a-aef7-3152958d55ac"
+          },
+          {
+            "code": "LCC",
+            "name": "The Lost Caverns of Ixalan Commander",
+            "kinds": [
+              "sealed",
+              "singles"
+            ],
+            "releaseDate": "2023-11-17",
+            "sourceId": "d253edc3-5bc7-4cf1-9446-a8540dedffa5"
           },
           {
             "code": "WHO",
@@ -626,16 +627,6 @@
             "sourceId": "392f7315-dc53-40a3-a2cc-5482dbd498b3"
           },
           {
-            "code": "ONC",
-            "name": "Phyrexia: All Will Be One Commander",
-            "kinds": [
-              "sealed",
-              "singles"
-            ],
-            "releaseDate": "2023-02-10",
-            "sourceId": "8c5e86d4-ae2d-42f7-a0e5-0e4141eb953d"
-          },
-          {
             "code": "ONE",
             "name": "Phyrexia: All Will Be One",
             "kinds": [
@@ -644,6 +635,16 @@
             ],
             "releaseDate": "2023-02-10",
             "sourceId": "04bef644-343f-4230-95ee-255f29aa67a2"
+          },
+          {
+            "code": "ONC",
+            "name": "Phyrexia: All Will Be One Commander",
+            "kinds": [
+              "sealed",
+              "singles"
+            ],
+            "releaseDate": "2023-02-10",
+            "sourceId": "8c5e86d4-ae2d-42f7-a0e5-0e4141eb953d"
           },
           {
             "code": "DMR",
@@ -711,16 +712,6 @@
             "sourceId": "f35f5dd8-5b95-4f52-bbe7-1c62909a8d08"
           },
           {
-            "code": "DMC",
-            "name": "Dominaria United Commander",
-            "kinds": [
-              "sealed",
-              "singles"
-            ],
-            "releaseDate": "2022-09-09",
-            "sourceId": "78076b27-f888-4723-b27c-44074accd261"
-          },
-          {
             "code": "DMU",
             "name": "Dominaria United",
             "kinds": [
@@ -729,6 +720,16 @@
             ],
             "releaseDate": "2022-09-09",
             "sourceId": "4e47a6cd-cdeb-4b0f-8f24-cfe1a0127cb3"
+          },
+          {
+            "code": "DMC",
+            "name": "Dominaria United Commander",
+            "kinds": [
+              "sealed",
+              "singles"
+            ],
+            "releaseDate": "2022-09-09",
+            "sourceId": "78076b27-f888-4723-b27c-44074accd261"
           },
           {
             "code": "2X2",
@@ -1851,16 +1852,6 @@
         "label": "2006",
         "sets": [
           {
-            "code": "TSB",
-            "name": "Time Spiral Timeshifted",
-            "kinds": [
-              "sealed",
-              "singles"
-            ],
-            "releaseDate": "2006-10-06",
-            "sourceId": "6519be58-b8cb-4cd7-9f5b-4db23364715b"
-          },
-          {
             "code": "TSP",
             "name": "Time Spiral",
             "kinds": [
@@ -1869,6 +1860,16 @@
             ],
             "releaseDate": "2006-10-06",
             "sourceId": "c1d109bc-ffd8-428f-8d7d-3f8d7e648046"
+          },
+          {
+            "code": "TSB",
+            "name": "Time Spiral Timeshifted",
+            "kinds": [
+              "sealed",
+              "singles"
+            ],
+            "releaseDate": "2006-10-06",
+            "sourceId": "6519be58-b8cb-4cd7-9f5b-4db23364715b"
           },
           {
             "code": "CSP",
@@ -2306,16 +2307,6 @@
             "sourceId": "5ac1f606-e682-46e9-ad0f-122a3783581b"
           },
           {
-            "code": "RIN",
-            "name": "Rinascimento",
-            "kinds": [
-              "sealed",
-              "singles"
-            ],
-            "releaseDate": "1995-08-01",
-            "sourceId": "4c53f6a5-90a1-44d6-a21b-bfa9dafba9e8"
-          },
-          {
             "code": "REN",
             "name": "Renaissance",
             "kinds": [
@@ -2324,6 +2315,16 @@
             ],
             "releaseDate": "1995-08-01",
             "sourceId": "bec33d25-cf6f-460f-918d-29b3009686bb"
+          },
+          {
+            "code": "RIN",
+            "name": "Rinascimento",
+            "kinds": [
+              "sealed",
+              "singles"
+            ],
+            "releaseDate": "1995-08-01",
+            "sourceId": "4c53f6a5-90a1-44d6-a21b-bfa9dafba9e8"
           },
           {
             "code": "CHR",
