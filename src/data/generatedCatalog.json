@@ -1,14 +1,13 @@
 {
-  "generatedAt": "2026-12-23T15:52:27.178Z",
+  "generatedAt": "2026-12-24T15:45:57.610Z",
   "sources": {
     "pokemon": {
-      "status": "preserved_previous_snapshot",
-      "syncedAt": "2026-12-23T15:52:27.178Z",
-      "error": "Error: 500 https://api.pokemontcg.io/v2/sets?pageSize=250"
+      "status": "ok",
+      "syncedAt": "2026-12-24T15:45:57.610Z"
     },
     "mtg": {
       "status": "ok",
-      "syncedAt": "2026-12-23T15:52:27.178Z"
+      "syncedAt": "2026-12-24T15:45:57.610Z"
     }
   },
   "games": {
@@ -37,16 +36,6 @@
             "sourceId": "4e7f31db-cf1b-4719-9ff9-2b9a3b3957f4"
           },
           {
-            "code": "NAC",
-            "name": "Nauctis: The Sunken Realm Commander",
-            "kinds": [
-              "sealed",
-              "singles"
-            ],
-            "releaseDate": "2027-02-05",
-            "sourceId": "622eb447-4a69-4ead-a833-9d02f626a230"
-          },
-          {
             "code": "NAU",
             "name": "Nauctis: The Sunken Realm",
             "kinds": [
@@ -55,22 +44,22 @@
             ],
             "releaseDate": "2027-02-05",
             "sourceId": "8e82e106-d6c8-4360-8c83-f6b4f8c5ecd1"
+          },
+          {
+            "code": "NAC",
+            "name": "Nauctis: The Sunken Realm Commander",
+            "kinds": [
+              "sealed",
+              "singles"
+            ],
+            "releaseDate": "2027-02-05",
+            "sourceId": "622eb447-4a69-4ead-a833-9d02f626a230"
           }
         ]
       },
       {
         "label": "2026",
         "sets": [
-          {
-            "code": "TRC",
-            "name": "Star Trek Commander",
-            "kinds": [
-              "sealed",
-              "singles"
-            ],
-            "releaseDate": "2026-11-13",
-            "sourceId": "a38c10be-90b1-4bb9-bd74-46784a751ac3"
-          },
           {
             "code": "TRK",
             "name": "Star Trek",
@@ -80,6 +69,16 @@
             ],
             "releaseDate": "2026-11-13",
             "sourceId": "b47039dc-da5a-448c-8feb-e77d458108a6"
+          },
+          {
+            "code": "TRC",
+            "name": "Star Trek Commander",
+            "kinds": [
+              "sealed",
+              "singles"
+            ],
+            "releaseDate": "2026-11-13",
+            "sourceId": "a38c10be-90b1-4bb9-bd74-46784a751ac3"
           },
           {
             "code": "MBC",
@@ -92,16 +91,6 @@
             "sourceId": "a4135564-9f37-4aaf-963a-90666f843e0d"
           },
           {
-            "code": "FRA",
-            "name": "Reality Fracture",
-            "kinds": [
-              "sealed",
-              "singles"
-            ],
-            "releaseDate": "2026-10-02",
-            "sourceId": "6595985e-39cf-4ca3-b43d-dd3e64749fdc"
-          },
-          {
             "code": "FRC",
             "name": "Reality Fracture Commander",
             "kinds": [
@@ -110,6 +99,16 @@
             ],
             "releaseDate": "2026-10-02",
             "sourceId": "cfd10490-7397-4143-bda7-d388b877636f"
+          },
+          {
+            "code": "FRA",
+            "name": "Reality Fracture",
+            "kinds": [
+              "sealed",
+              "singles"
+            ],
+            "releaseDate": "2026-10-02",
+            "sourceId": "6595985e-39cf-4ca3-b43d-dd3e64749fdc"
           },
           {
             "code": "HOB",
@@ -122,16 +121,6 @@
             "sourceId": "59218c23-cb7a-4fde-9cff-3f2f71af1308"
           },
           {
-            "code": "MSH",
-            "name": "Marvel Super Heroes",
-            "kinds": [
-              "sealed",
-              "singles"
-            ],
-            "releaseDate": "2026-06-26",
-            "sourceId": "ba9bf625-681c-4a4e-ab48-399b2fecac6b"
-          },
-          {
             "code": "MSC",
             "name": "Marvel Super Heroes Commander",
             "kinds": [
@@ -140,6 +129,16 @@
             ],
             "releaseDate": "2026-06-26",
             "sourceId": "9d739461-c5ac-43a1-af41-3d5a585b5c8d"
+          },
+          {
+            "code": "MSH",
+            "name": "Marvel Super Heroes",
+            "kinds": [
+              "sealed",
+              "singles"
+            ],
+            "releaseDate": "2026-06-26",
+            "sourceId": "ba9bf625-681c-4a4e-ab48-399b2fecac6b"
           },
           {
             "code": "SOS",
@@ -277,16 +276,6 @@
             "sourceId": "1361ca81-1304-49a8-b2e6-e76a4aa4a8c3"
           },
           {
-            "code": "DRC",
-            "name": "Aetherdrift Commander",
-            "kinds": [
-              "sealed",
-              "singles"
-            ],
-            "releaseDate": "2025-02-14",
-            "sourceId": "d33ef7a4-41bb-4f16-bad3-b3ee13c257e6"
-          },
-          {
             "code": "DFT",
             "name": "Aetherdrift",
             "kinds": [
@@ -295,6 +284,16 @@
             ],
             "releaseDate": "2025-02-14",
             "sourceId": "23464cc2-a69c-427d-b8a7-08e5d80235d7"
+          },
+          {
+            "code": "DRC",
+            "name": "Aetherdrift Commander",
+            "kinds": [
+              "sealed",
+              "singles"
+            ],
+            "releaseDate": "2025-02-14",
+            "sourceId": "d33ef7a4-41bb-4f16-bad3-b3ee13c257e6"
           },
           {
             "code": "INR",
@@ -342,6 +341,16 @@
             "sourceId": "2a0b24ac-7614-4a08-b58a-b64f7c173361"
           },
           {
+            "code": "DSC",
+            "name": "Duskmourn: House of Horror Commander",
+            "kinds": [
+              "sealed",
+              "singles"
+            ],
+            "releaseDate": "2024-09-27",
+            "sourceId": "4c822528-83c3-42c7-8708-dd1d37166819"
+          },
+          {
             "code": "DSK",
             "name": "Duskmourn: House of Horror",
             "kinds": [
@@ -352,14 +361,14 @@
             "sourceId": "a111d8a9-b647-48ec-afab-2b78f92173f5"
           },
           {
-            "code": "DSC",
-            "name": "Duskmourn: House of Horror Commander",
+            "code": "BLB",
+            "name": "Bloomburrow",
             "kinds": [
               "sealed",
               "singles"
             ],
-            "releaseDate": "2024-09-27",
-            "sourceId": "4c822528-83c3-42c7-8708-dd1d37166819"
+            "releaseDate": "2024-08-02",
+            "sourceId": "a2f58272-bba6-439d-871e-7a46686ac018"
           },
           {
             "code": "BLC",
@@ -382,16 +391,6 @@
             "sourceId": "1e6879fe-2f29-4ad7-8d42-7f5bfb469f4a"
           },
           {
-            "code": "BLB",
-            "name": "Bloomburrow",
-            "kinds": [
-              "sealed",
-              "singles"
-            ],
-            "releaseDate": "2024-08-02",
-            "sourceId": "a2f58272-bba6-439d-871e-7a46686ac018"
-          },
-          {
             "code": "ACR",
             "name": "Assassin's Creed",
             "kinds": [
@@ -412,16 +411,6 @@
             "sourceId": "20e53d4f-2ce8-4d82-9c7c-e6378a0134ad"
           },
           {
-            "code": "M3C",
-            "name": "Modern Horizons 3 Commander",
-            "kinds": [
-              "sealed",
-              "singles"
-            ],
-            "releaseDate": "2024-06-14",
-            "sourceId": "f5e00721-cf99-43ba-bf16-b22d56d12c73"
-          },
-          {
             "code": "MH3",
             "name": "Modern Horizons 3",
             "kinds": [
@@ -432,14 +421,14 @@
             "sourceId": "3ed80bb6-77e8-4aa7-8262-95377a38aba1"
           },
           {
-            "code": "BIG",
-            "name": "The Big Score",
+            "code": "M3C",
+            "name": "Modern Horizons 3 Commander",
             "kinds": [
               "sealed",
               "singles"
             ],
-            "releaseDate": "2024-04-19",
-            "sourceId": "14332d2c-ba93-4498-bf3f-9d601f88f783"
+            "releaseDate": "2024-06-14",
+            "sourceId": "f5e00721-cf99-43ba-bf16-b22d56d12c73"
           },
           {
             "code": "OTC",
@@ -462,6 +451,16 @@
             "sourceId": "55a85ebe-644e-4bef-8be8-5290408be3d1"
           },
           {
+            "code": "BIG",
+            "name": "The Big Score",
+            "kinds": [
+              "sealed",
+              "singles"
+            ],
+            "releaseDate": "2024-04-19",
+            "sourceId": "14332d2c-ba93-4498-bf3f-9d601f88f783"
+          },
+          {
             "code": "PIP",
             "name": "Fallout",
             "kinds": [
@@ -482,16 +481,6 @@
             "sourceId": "d4bfabcf-a859-43a4-9d8a-665533c8b174"
           },
           {
-            "code": "MKM",
-            "name": "Murders at Karlov Manor",
-            "kinds": [
-              "sealed",
-              "singles"
-            ],
-            "releaseDate": "2024-02-09",
-            "sourceId": "2b17794b-15c3-4796-ad6f-0887a0eceeca"
-          },
-          {
             "code": "MKC",
             "name": "Murders at Karlov Manor Commander",
             "kinds": [
@@ -500,6 +489,16 @@
             ],
             "releaseDate": "2024-02-09",
             "sourceId": "286c37ca-ba65-4d3e-8c5d-d1878d88fd95"
+          },
+          {
+            "code": "MKM",
+            "name": "Murders at Karlov Manor",
+            "kinds": [
+              "sealed",
+              "singles"
+            ],
+            "releaseDate": "2024-02-09",
+            "sourceId": "2b17794b-15c3-4796-ad6f-0887a0eceeca"
           },
           {
             "code": "RVR",
@@ -712,16 +711,6 @@
             "sourceId": "f35f5dd8-5b95-4f52-bbe7-1c62909a8d08"
           },
           {
-            "code": "DMC",
-            "name": "Dominaria United Commander",
-            "kinds": [
-              "sealed",
-              "singles"
-            ],
-            "releaseDate": "2022-09-09",
-            "sourceId": "78076b27-f888-4723-b27c-44074accd261"
-          },
-          {
             "code": "DMU",
             "name": "Dominaria United",
             "kinds": [
@@ -730,6 +719,16 @@
             ],
             "releaseDate": "2022-09-09",
             "sourceId": "4e47a6cd-cdeb-4b0f-8f24-cfe1a0127cb3"
+          },
+          {
+            "code": "DMC",
+            "name": "Dominaria United Commander",
+            "kinds": [
+              "sealed",
+              "singles"
+            ],
+            "releaseDate": "2022-09-09",
+            "sourceId": "78076b27-f888-4723-b27c-44074accd261"
           },
           {
             "code": "2X2",
@@ -817,16 +816,6 @@
         "label": "2021",
         "sets": [
           {
-            "code": "VOW",
-            "name": "Innistrad: Crimson Vow",
-            "kinds": [
-              "sealed",
-              "singles"
-            ],
-            "releaseDate": "2021-11-19",
-            "sourceId": "8144b676-569f-4716-8005-bc8f0778f3fa"
-          },
-          {
             "code": "VOC",
             "name": "Crimson Vow Commander",
             "kinds": [
@@ -835,6 +824,16 @@
             ],
             "releaseDate": "2021-11-19",
             "sourceId": "b2e444f7-41e6-4172-ba01-47d91d5e7bbc"
+          },
+          {
+            "code": "VOW",
+            "name": "Innistrad: Crimson Vow",
+            "kinds": [
+              "sealed",
+              "singles"
+            ],
+            "releaseDate": "2021-11-19",
+            "sourceId": "8144b676-569f-4716-8005-bc8f0778f3fa"
           },
           {
             "code": "MIC",
@@ -897,16 +896,6 @@
             "sourceId": "7b3294cf-104e-43fb-8170-add3e78faca7"
           },
           {
-            "code": "STX",
-            "name": "Strixhaven: School of Mages",
-            "kinds": [
-              "sealed",
-              "singles"
-            ],
-            "releaseDate": "2021-04-23",
-            "sourceId": "541c3c28-8747-40e5-a231-8e8f33234859"
-          },
-          {
             "code": "C21",
             "name": "Commander 2021",
             "kinds": [
@@ -915,6 +904,16 @@
             ],
             "releaseDate": "2021-04-23",
             "sourceId": "27bf6dbd-a9e1-4904-afa7-d28fc7745c4f"
+          },
+          {
+            "code": "STX",
+            "name": "Strixhaven: School of Mages",
+            "kinds": [
+              "sealed",
+              "singles"
+            ],
+            "releaseDate": "2021-04-23",
+            "sourceId": "541c3c28-8747-40e5-a231-8e8f33234859"
           },
           {
             "code": "TSR",
@@ -972,16 +971,6 @@
             "sourceId": "67e47ba2-b019-4181-9005-fe9fc021de44"
           },
           {
-            "code": "ZNC",
-            "name": "Zendikar Rising Commander",
-            "kinds": [
-              "sealed",
-              "singles"
-            ],
-            "releaseDate": "2020-09-25",
-            "sourceId": "25c6bd9b-4e10-40a4-b9b5-0f4d9b5852a1"
-          },
-          {
             "code": "ZNR",
             "name": "Zendikar Rising",
             "kinds": [
@@ -990,6 +979,16 @@
             ],
             "releaseDate": "2020-09-25",
             "sourceId": "f4e01fa7-b254-42dd-849f-69b58027a8c4"
+          },
+          {
+            "code": "ZNC",
+            "name": "Zendikar Rising Commander",
+            "kinds": [
+              "sealed",
+              "singles"
+            ],
+            "releaseDate": "2020-09-25",
+            "sourceId": "25c6bd9b-4e10-40a4-b9b5-0f4d9b5852a1"
           },
           {
             "code": "2XM",
@@ -1852,16 +1851,6 @@
         "label": "2006",
         "sets": [
           {
-            "code": "TSP",
-            "name": "Time Spiral",
-            "kinds": [
-              "sealed",
-              "singles"
-            ],
-            "releaseDate": "2006-10-06",
-            "sourceId": "c1d109bc-ffd8-428f-8d7d-3f8d7e648046"
-          },
-          {
             "code": "TSB",
             "name": "Time Spiral Timeshifted",
             "kinds": [
@@ -1870,6 +1859,16 @@
             ],
             "releaseDate": "2006-10-06",
             "sourceId": "6519be58-b8cb-4cd7-9f5b-4db23364715b"
+          },
+          {
+            "code": "TSP",
+            "name": "Time Spiral",
+            "kinds": [
+              "sealed",
+              "singles"
+            ],
+            "releaseDate": "2006-10-06",
+            "sourceId": "c1d109bc-ffd8-428f-8d7d-3f8d7e648046"
           },
           {
             "code": "CSP",
@@ -2307,16 +2306,6 @@
             "sourceId": "5ac1f606-e682-46e9-ad0f-122a3783581b"
           },
           {
-            "code": "REN",
-            "name": "Renaissance",
-            "kinds": [
-              "sealed",
-              "singles"
-            ],
-            "releaseDate": "1995-08-01",
-            "sourceId": "bec33d25-cf6f-460f-918d-29b3009686bb"
-          },
-          {
             "code": "RIN",
             "name": "Rinascimento",
             "kinds": [
@@ -2325,6 +2314,16 @@
             ],
             "releaseDate": "1995-08-01",
             "sourceId": "4c53f6a5-90a1-44d6-a21b-bfa9dafba9e8"
+          },
+          {
+            "code": "REN",
+            "name": "Renaissance",
+            "kinds": [
+              "sealed",
+              "singles"
+            ],
+            "releaseDate": "1995-08-01",
+            "sourceId": "bec33d25-cf6f-460f-918d-29b3009686bb"
           },
           {
             "code": "BCHR",
@@ -2422,16 +2421,6 @@
             "sourceId": "78c50b4b-b220-455b-a2d5-cee458fa56f3"
           },
           {
-            "code": "3ED",
-            "name": "Revised Edition",
-            "kinds": [
-              "sealed",
-              "singles"
-            ],
-            "releaseDate": "1994-04-11",
-            "sourceId": "45a69797-8adf-468e-a4e1-ba81fd9d66ac"
-          },
-          {
             "code": "FBB",
             "name": "Foreign Black Border",
             "kinds": [
@@ -2440,6 +2429,16 @@
             ],
             "releaseDate": "1994-04-11",
             "sourceId": "60648044-9f6a-4961-81af-47a0a94dfac9"
+          },
+          {
+            "code": "3ED",
+            "name": "Revised Edition",
+            "kinds": [
+              "sealed",
+              "singles"
+            ],
+            "releaseDate": "1994-04-11",
+            "sourceId": "45a69797-8adf-468e-a4e1-ba81fd9d66ac"
           },
           {
             "code": "ATQ",
